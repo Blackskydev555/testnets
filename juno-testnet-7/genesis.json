@@ -14,9 +14,7 @@
       "max_bytes": "1048576"
     },
     "validator": {
-      "pub_key_types": [
-        "ed25519"
-      ]
+      "pub_key_types": ["ed25519"]
     },
     "version": {}
   },
@@ -807744,7 +807742,7 @@
         "community_pool": [
           {
             "denom": "ujuno",
-            "amount": 20000000000000
+            "amount": "20000000000000"
           }
         ]
       },
@@ -807792,10 +807790,7 @@
         "clients_consensus": [],
         "clients_metadata": [],
         "params": {
-          "allowed_clients": [
-            "06-solomachine",
-            "07-tendermint"
-          ]
+          "allowed_clients": ["06-solomachine", "07-tendermint"]
         },
         "create_localhost": false,
         "next_client_sequence": "0"
@@ -807846,9 +807841,9 @@
     "staking": {
       "params": {
         "unbonding_time": "1814400s",
-        "max_validators": 100,
-        "max_entries": 7,
-        "historical_entries": 10000,
+        "max_validators": "100",
+        "max_entries": "7",
+        "historical_entries": "10000",
         "bond_denom": "ujuno"
       },
       "last_total_power": "0",
