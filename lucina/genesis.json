@@ -1,5 +1,5 @@
 {
-  "genesis_time": "2021-06-24T16:00:00.00000000Z",
+  "genesis_time": "2021-06-23T16:00:00.00000000Z",
   "chain_id": "lucina",
   "initial_height": "1",
   "consensus_params": {
