@@ -1,6 +1,6 @@
 {
-  "genesis_time": "2021-05-27T17:04:24.49653017Z",
-  "chain_id": "juno-1",
+  "genesis_time": "2021-06-24T16:00:00.00000000Z",
+  "chain_id": "lucina",
   "initial_height": "1",
   "consensus_params": {
     "block": {
@@ -29,6 +29,118 @@
         "sig_verify_cost_secp256k1": "1000"
       },
       "accounts": [
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno1468uwm9fsulewkcenq4fkt9gjlxtaxy9vvkh6x",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno1pva2539e89cexrjtqdzflcyfhkvuqek6qjzv9w",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno1cwfkrgkarxway65zxhjjqg49vfsx94h6m3cpkt",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno1w8cpaaljwrytquj86kvp9s72lvmddcc2s67c82",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno10dy8z76mcnwq628hq4uzz9phe6d6uv3573t88n",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno16k6y055j6upptdtlqcfgz8wa6ardrc7dzj4mz8",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno1qnshaxp9w7aecthj2sn4c0uct07urg3tsd2rqs",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno1xsh08yqlv8r434ssqjqphc8qjkv4z56r7jpwtt",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno1xzka8lxfjwlvar682vw48sw2vc66hfs0hqmkyt",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno1zzt64lnkur300x2vlg0nh39v68p023v8tv0sx4",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno1fdvd2r0uvkp33g0tenn4vr4wxmh3ncppdru5f6",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno1nyk5x903kh6gayq76pln4yd07874kresv44tw7",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno1ludczrvlw36fkur9vy49lx4vjqhppn30h42ufg",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno1a7juula9p2wunyfurkv258d0yaj7d03anzntwe",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno1p0nwv6qd0tl5320c44k8uag4t233gc6y9pxaua",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno15vcmvz78uwzr9ev9744zxcla6px3dm98htcaxd",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
         {
           "@type": "/cosmos.auth.v1beta1.BaseAccount",
           "address": "juno18u26754jdyvkc6u246juxn42n2kjqlz7m5ekve",
@@ -353397,6 +353509,150 @@
         "default_send_enabled": true
       },
       "balances": [
+        {
+          "address": "juno1468uwm9fsulewkcenq4fkt9gjlxtaxy9vvkh6x",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "1000000000000"
+            }
+          ]
+        },
+        {
+          "address": "juno1qnshaxp9w7aecthj2sn4c0uct07urg3tsd2rqs",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "100000000"
+            }
+          ]
+        },
+        {
+          "address": "juno1pva2539e89cexrjtqdzflcyfhkvuqek6qjzv9w",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "100000000"
+            }
+          ]
+        },
+        {
+          "address": "juno1p0nwv6qd0tl5320c44k8uag4t233gc6y9pxaua",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "100000000"
+            }
+          ]
+        },
+        {
+          "address": "juno1zzt64lnkur300x2vlg0nh39v68p023v8tv0sx4",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "100000000"
+            }
+          ]
+        },
+        {
+          "address": "juno1xzka8lxfjwlvar682vw48sw2vc66hfs0hqmkyt",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "100000000"
+            }
+          ]
+        },
+        {
+          "address": "juno1xsh08yqlv8r434ssqjqphc8qjkv4z56r7jpwtt",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "100000000"
+            }
+          ]
+        },
+        {
+          "address": "juno1fdvd2r0uvkp33g0tenn4vr4wxmh3ncppdru5f6",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "100000000"
+            }
+          ]
+        },
+        {
+          "address": "juno1w8cpaaljwrytquj86kvp9s72lvmddcc2s67c82",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "100000000"
+            }
+          ]
+        },
+        {
+          "address": "juno10dy8z76mcnwq628hq4uzz9phe6d6uv3573t88n",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "100000000"
+            }
+          ]
+        },
+        {
+          "address": "juno1nyk5x903kh6gayq76pln4yd07874kresv44tw7",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "100000000"
+            }
+          ]
+        },
+        {
+          "address": "juno15vcmvz78uwzr9ev9744zxcla6px3dm98htcaxd",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "100000000"
+            }
+          ]
+        },
+        {
+          "address": "juno1cwfkrgkarxway65zxhjjqg49vfsx94h6m3cpkt",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "100000000"
+            }
+          ]
+        },
+        {
+          "address": "juno16k6y055j6upptdtlqcfgz8wa6ardrc7dzj4mz8",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "100000000"
+            }
+          ]
+        },
+        {
+          "address": "juno1a7juula9p2wunyfurkv258d0yaj7d03anzntwe",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "100000000"
+            }
+          ]
+        },
+        {
+          "address": "juno1ludczrvlw36fkur9vy49lx4vjqhppn30h42ufg",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "100000000"
+            }
+          ]
+        },
         {
           "address": "juno1qqqyfe3l7xpxurw9e7lmplwj837uy5nu6pu5kw",
           "coins": [
@@ -807721,7 +807977,7 @@
       "supply": [
         {
           "denom": "ujuno",
-          "amount": "72819737204316"
+          "amount": "73821227204316"
         }
       ],
       "denom_metadata": []
@@ -807764,7 +808020,679 @@
       "evidence": []
     },
     "genutil": {
-      "gen_txs": []
+      "gen_txs": [
+        {
+          "body": {
+            "messages": [
+              {
+                "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+                "description": {
+                  "moniker": "blockscape",
+                  "identity": "",
+                  "website": "",
+                  "security_contact": "",
+                  "details": ""
+                },
+                "commission": {
+                  "rate": "0.100000000000000000",
+                  "max_rate": "0.200000000000000000",
+                  "max_change_rate": "0.010000000000000000"
+                },
+                "min_self_delegation": "1",
+                "delegator_address": "juno1cwfkrgkarxway65zxhjjqg49vfsx94h6m3cpkt",
+                "validator_address": "junovaloper1cwfkrgkarxway65zxhjjqg49vfsx94h6yvwwdj",
+                "pubkey": {
+                  "@type": "/cosmos.crypto.ed25519.PubKey",
+                  "key": "Kj1T19zo4CesnTl5jx3vmpdXRJ0tnoZdoWwM9M89R4I="
+                },
+                "value": {
+                  "denom": "ujuno",
+                  "amount": "90000000"
+                }
+              }
+            ],
+            "memo": "1c667727dec684af1d985072b11652ca47dd2ff0@172.16.2.61:26656",
+            "timeout_height": "0",
+            "extension_options": [],
+            "non_critical_extension_options": []
+          },
+          "auth_info": {
+            "signer_infos": [
+              {
+                "public_key": {
+                  "@type": "/cosmos.crypto.secp256k1.PubKey",
+                  "key": "A+M8YDom49M2DjkQ4RLtmuKUJi3Shl2hCO91SkeUckxj"
+                },
+                "mode_info": {
+                  "single": {
+                    "mode": "SIGN_MODE_DIRECT"
+                  }
+                },
+                "sequence": "0"
+              }
+            ],
+            "fee": {
+              "amount": [],
+              "gas_limit": "200000",
+              "payer": "",
+              "granter": ""
+            }
+          },
+          "signatures": [
+            "nZE2bKzE9xctL+qwPnOvFXCKvv8bunrVl01v5tT2Gp9ZDcDMSFYzxdyWvIKLxRfuUUbnPCN0XMAA9pC1xxeH4A=="
+          ]
+        },
+        {
+          "body": {
+            "messages": [
+              {
+                "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+                "description": {
+                  "moniker": "needlecast",
+                  "identity": "",
+                  "website": "",
+                  "security_contact": "",
+                  "details": ""
+                },
+                "commission": {
+                  "rate": "0.100000000000000000",
+                  "max_rate": "0.200000000000000000",
+                  "max_change_rate": "0.010000000000000000"
+                },
+                "min_self_delegation": "1",
+                "delegator_address": "juno1w8cpaaljwrytquj86kvp9s72lvmddcc2s67c82",
+                "validator_address": "junovaloper1w8cpaaljwrytquj86kvp9s72lvmddcc208ghun",
+                "pubkey": {
+                  "@type": "/cosmos.crypto.ed25519.PubKey",
+                  "key": "TTQVd+gCTa2Esh/An5wKb7mPUKeDvdKWGxAbFiAp0mE="
+                },
+                "value": {
+                  "denom": "ujuno",
+                  "amount": "90000000"
+                }
+              }
+            ],
+            "memo": "2e2628319f50a61e979cb1a86234351f93aff62c@172.31.44.248:26656",
+            "timeout_height": "0",
+            "extension_options": [],
+            "non_critical_extension_options": []
+          },
+          "auth_info": {
+            "signer_infos": [
+              {
+                "public_key": {
+                  "@type": "/cosmos.crypto.secp256k1.PubKey",
+                  "key": "A8g4u/Rx7gCUrDo0E5W1whLM514wH0pH3b0l6GTQj1gF"
+                },
+                "mode_info": {
+                  "single": {
+                    "mode": "SIGN_MODE_DIRECT"
+                  }
+                },
+                "sequence": "0"
+              }
+            ],
+            "fee": {
+              "amount": [],
+              "gas_limit": "200000",
+              "payer": "",
+              "granter": ""
+            }
+          },
+          "signatures": [
+            "J4/YtPfG3zxstSnX/HYQMq0jyU66Yd/tgLdpOdQtuXsbqeZ+i2u2SPz0gKUNK4aFrjqJtOwSDz0q8XBNa+KO1g=="
+          ]
+        },
+        {
+          "body": {
+            "messages": [
+              {
+                "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+                "description": {
+                  "moniker": "meow",
+                  "identity": "",
+                  "website": "",
+                  "security_contact": "",
+                  "details": ""
+                },
+                "commission": {
+                  "rate": "0.100000000000000000",
+                  "max_rate": "0.200000000000000000",
+                  "max_change_rate": "0.010000000000000000"
+                },
+                "min_self_delegation": "1",
+                "delegator_address": "juno1pva2539e89cexrjtqdzflcyfhkvuqek6qjzv9w",
+                "validator_address": "junovaloper1pva2539e89cexrjtqdzflcyfhkvuqek6l05r7h",
+                "pubkey": {
+                  "@type": "/cosmos.crypto.ed25519.PubKey",
+                  "key": "nr1WsiMfdBBaumiuU+KXD1QzumEribzHlCwBYsWW8r0="
+                },
+                "value": {
+                  "denom": "ujuno",
+                  "amount": "90000000"
+                }
+              }
+            ],
+            "memo": "3a46840ad6ef9f014fb8157409eef6808806c861@74.207.254.130:26656",
+            "timeout_height": "0",
+            "extension_options": [],
+            "non_critical_extension_options": []
+          },
+          "auth_info": {
+            "signer_infos": [
+              {
+                "public_key": {
+                  "@type": "/cosmos.crypto.secp256k1.PubKey",
+                  "key": "Ary7+04PA9+3Z/UbQ9uHoMxaU0EO9Gv/L6/oIYnYFoDI"
+                },
+                "mode_info": {
+                  "single": {
+                    "mode": "SIGN_MODE_DIRECT"
+                  }
+                },
+                "sequence": "0"
+              }
+            ],
+            "fee": {
+              "amount": [],
+              "gas_limit": "200000",
+              "payer": "",
+              "granter": ""
+            }
+          },
+          "signatures": [
+            "rxPN882LKkvlnwCCp6GqJNAAsmNOB8nT+Zf0BgAQ50FWowXx+jcl7ujo6XoN8VhQ7nnnFaAgvFqn0BcW/8N9sQ=="
+          ]
+        },
+        {
+          "body": {
+            "messages": [
+              {
+                "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+                "description": {
+                  "moniker": "SpacePotato",
+                  "identity": "B41FCF161C4B971B",
+                  "website": "",
+                  "security_contact": "",
+                  "details": "Vali-tater!"
+                },
+                "commission": {
+                  "rate": "0.100000000000000000",
+                  "max_rate": "0.200000000000000000",
+                  "max_change_rate": "0.010000000000000000"
+                },
+                "min_self_delegation": "1",
+                "delegator_address": "juno1qnshaxp9w7aecthj2sn4c0uct07urg3tsd2rqs",
+                "validator_address": "junovaloper1qnshaxp9w7aecthj2sn4c0uct07urg3t0suvmf",
+                "pubkey": {
+                  "@type": "/cosmos.crypto.ed25519.PubKey",
+                  "key": "QGx8aEyih6VrProR600c3bHJdHgwH8zW1URbg5e5CPc="
+                },
+                "value": {
+                  "denom": "ujuno",
+                  "amount": "90000000"
+                }
+              }
+            ],
+            "memo": "74667752912bb51325492682ab97bbff8edb7101@165.232.134.27:26656",
+            "timeout_height": "0",
+            "extension_options": [],
+            "non_critical_extension_options": []
+          },
+          "auth_info": {
+            "signer_infos": [
+              {
+                "public_key": {
+                  "@type": "/cosmos.crypto.secp256k1.PubKey",
+                  "key": "AhWsUh5ed79aIYZ2WwKu4Zr8rS5+otZ2xi3l6UyploU1"
+                },
+                "mode_info": {
+                  "single": {
+                    "mode": "SIGN_MODE_DIRECT"
+                  }
+                },
+                "sequence": "0"
+              }
+            ],
+            "fee": {
+              "amount": [],
+              "gas_limit": "200000",
+              "payer": "",
+              "granter": ""
+            }
+          },
+          "signatures": [
+            "P1g/kr5bBipInn7kMYCicqwh4tlaj/FfCKL3lcEVseV5pmVr16izxOtVRQoGHDDKwFumJaDzUVQRihiPzNSp/Q=="
+          ]
+        },
+        {
+          "body": {
+            "messages": [
+              {
+                "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+                "description": {
+                  "moniker": "Simply Staking",
+                  "identity": "",
+                  "website": "",
+                  "security_contact": "",
+                  "details": ""
+                },
+                "commission": {
+                  "rate": "0.100000000000000000",
+                  "max_rate": "0.200000000000000000",
+                  "max_change_rate": "0.010000000000000000"
+                },
+                "min_self_delegation": "1",
+                "delegator_address": "juno1xzka8lxfjwlvar682vw48sw2vc66hfs0hqmkyt",
+                "validator_address": "junovaloper1xzka8lxfjwlvar682vw48sw2vc66hfs0gadelj",
+                "pubkey": {
+                  "@type": "/cosmos.crypto.ed25519.PubKey",
+                  "key": "k7Qcz/5RvtsuhtmczJLWD1RIkVJ75OvLrC6HefW32DQ="
+                },
+                "value": {
+                  "denom": "ujuno",
+                  "amount": "90000000"
+                }
+              }
+            ],
+            "memo": "83e15c0440bc9a2e74c7deb28f2c7a1b2c4142e9@172.26.10.55:26656",
+            "timeout_height": "0",
+            "extension_options": [],
+            "non_critical_extension_options": []
+          },
+          "auth_info": {
+            "signer_infos": [
+              {
+                "public_key": {
+                  "@type": "/cosmos.crypto.secp256k1.PubKey",
+                  "key": "AvelfVR3aX7pYMWyyLNM2sbIi5FWtOaMOj4yPk6toaqa"
+                },
+                "mode_info": {
+                  "single": {
+                    "mode": "SIGN_MODE_DIRECT"
+                  }
+                },
+                "sequence": "0"
+              }
+            ],
+            "fee": {
+              "amount": [],
+              "gas_limit": "200000",
+              "payer": "",
+              "granter": ""
+            }
+          },
+          "signatures": [
+            "+eJ8m0UKlsD+pNR1HQTwIwPuSRcPQHe6Sr4Xkt4obGFZQgzfvv3jRj25vN99WP71lVcQV7UCqmA3Ma8mlHhK2g=="
+          ]
+        },
+        {
+          "body": {
+            "messages": [
+              {
+                "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+                "description": {
+                  "moniker": "8888",
+                  "identity": "",
+                  "website": "",
+                  "security_contact": "",
+                  "details": ""
+                },
+                "commission": {
+                  "rate": "0.100000000000000000",
+                  "max_rate": "0.200000000000000000",
+                  "max_change_rate": "0.010000000000000000"
+                },
+                "min_self_delegation": "1",
+                "delegator_address": "juno1zzt64lnkur300x2vlg0nh39v68p023v8tv0sx4",
+                "validator_address": "junovaloper1zzt64lnkur300x2vlg0nh39v68p023v853elav",
+                "pubkey": {
+                  "@type": "/cosmos.crypto.ed25519.PubKey",
+                  "key": "LIjuFxRPxb0+kpVXrH+29+KuQbIHY9zZwy6FTXRY1/o="
+                },
+                "value": {
+                  "denom": "ujuno",
+                  "amount": "90000000"
+                }
+              }
+            ],
+            "memo": "ade09d3bbeaca96f96b4fed9b533225be01f3ac4@95.179.144.100:26656",
+            "timeout_height": "0",
+            "extension_options": [],
+            "non_critical_extension_options": []
+          },
+          "auth_info": {
+            "signer_infos": [
+              {
+                "public_key": {
+                  "@type": "/cosmos.crypto.secp256k1.PubKey",
+                  "key": "A47FI6/MmfTomqfxNXCrmLZLwncXeRK8Fl7Tm/J0WqBC"
+                },
+                "mode_info": {
+                  "single": {
+                    "mode": "SIGN_MODE_DIRECT"
+                  }
+                },
+                "sequence": "0"
+              }
+            ],
+            "fee": {
+              "amount": [],
+              "gas_limit": "200000",
+              "payer": "",
+              "granter": ""
+            }
+          },
+          "signatures": [
+            "77DSWbq3MsMFu4+O1Ugt9r1hLOrtYx/tpHCA7Uz3znV8lUgk1bonO3JmehhMNWi2W0DDynikwF9FYDZC5LBxew=="
+          ]
+        },
+        {
+          "body": {
+            "messages": [
+              {
+                "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+                "description": {
+                  "moniker": "highlander-nodes",
+                  "identity": "",
+                  "website": "",
+                  "security_contact": "",
+                  "details": ""
+                },
+                "commission": {
+                  "rate": "0.100000000000000000",
+                  "max_rate": "0.200000000000000000",
+                  "max_change_rate": "0.010000000000000000"
+                },
+                "min_self_delegation": "1",
+                "delegator_address": "juno1nyk5x903kh6gayq76pln4yd07874kresv44tw7",
+                "validator_address": "junovaloper1nyk5x903kh6gayq76pln4yd07874kresngry48",
+                "pubkey": {
+                  "@type": "/cosmos.crypto.ed25519.PubKey",
+                  "key": "1/vACJZjc3/a2cfJxCdUNYiErhODQLiqRYW3ulmqjns="
+                },
+                "value": {
+                  "denom": "ujuno",
+                  "amount": "90000000"
+                }
+              }
+            ],
+            "memo": "e6c004cc2a4dc07c1b1a55092755e3a1a4bd3430@159.65.21.88:26656",
+            "timeout_height": "0",
+            "extension_options": [],
+            "non_critical_extension_options": []
+          },
+          "auth_info": {
+            "signer_infos": [
+              {
+                "public_key": {
+                  "@type": "/cosmos.crypto.secp256k1.PubKey",
+                  "key": "AsEJCeZTGrDu7u4DnbuelayRNQvEkL6AeeCkhL05zLui"
+                },
+                "mode_info": {
+                  "single": {
+                    "mode": "SIGN_MODE_DIRECT"
+                  }
+                },
+                "sequence": "0"
+              }
+            ],
+            "fee": {
+              "amount": [],
+              "gas_limit": "200000",
+              "payer": "",
+              "granter": ""
+            }
+          },
+          "signatures": [
+            "B38bhUS/n0BVu7r8l+ok/Cglxb73snUdNDQ2vIFNn6Qqi8YB3glm59c9Zs/9Qx8K5KHU9HuoEJkkHV29l0s5TA=="
+          ]
+        },
+        {
+          "body": {
+            "messages": [
+              {
+                "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+                "description": {
+                  "moniker": "nullmames",
+                  "identity": "",
+                  "website": "",
+                  "security_contact": "",
+                  "details": ""
+                },
+                "commission": {
+                  "rate": "0.100000000000000000",
+                  "max_rate": "0.200000000000000000",
+                  "max_change_rate": "0.010000000000000000"
+                },
+                "min_self_delegation": "1",
+                "delegator_address": "juno1ludczrvlw36fkur9vy49lx4vjqhppn30h42ufg",
+                "validator_address": "junovaloper1ludczrvlw36fkur9vy49lx4vjqhppn30ggunj3",
+                "pubkey": {
+                  "@type": "/cosmos.crypto.ed25519.PubKey",
+                  "key": "+vZPP6QFMUUkCO+MyMdOZGUzuNLAB98ruw6Rjfvnk60="
+                },
+                "value": {
+                  "denom": "ujuno",
+                  "amount": "90000000"
+                }
+              }
+            ],
+            "memo": "ec730773944fbdc6a8c4918984f571aa57c975a3@192.168.1.199:26656",
+            "timeout_height": "0",
+            "extension_options": [],
+            "non_critical_extension_options": []
+          },
+          "auth_info": {
+            "signer_infos": [
+              {
+                "public_key": {
+                  "@type": "/cosmos.crypto.secp256k1.PubKey",
+                  "key": "A5ml0JcMHCr1rAYe69rW6iEn8XTXxfS5TLxKJLRirujT"
+                },
+                "mode_info": {
+                  "single": {
+                    "mode": "SIGN_MODE_DIRECT"
+                  }
+                },
+                "sequence": "0"
+              }
+            ],
+            "fee": {
+              "amount": [],
+              "gas_limit": "200000",
+              "payer": "",
+              "granter": ""
+            }
+          },
+          "signatures": [
+            "L7uOfvttIh0VxGTTcoHaRvibSb/ZP/lRE4HW26K/Ikk+kUWIKsTHtoJzA8og8oa5s3HMqdsjeg45mymFW5vGxw=="
+          ]
+        },
+        {
+          "body": {
+            "messages": [
+              {
+                "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+                "description": {
+                  "moniker": "securesecrets",
+                  "identity": "",
+                  "website": "",
+                  "security_contact": "",
+                  "details": ""
+                },
+                "commission": {
+                  "rate": "0.100000000000000000",
+                  "max_rate": "0.200000000000000000",
+                  "max_change_rate": "0.010000000000000000"
+                },
+                "min_self_delegation": "1",
+                "delegator_address": "juno1a7juula9p2wunyfurkv258d0yaj7d03anzntwe",
+                "validator_address": "junovaloper1a7juula9p2wunyfurkv258d0yaj7d03avl9y4q",
+                "pubkey": {
+                  "@type": "/cosmos.crypto.ed25519.PubKey",
+                  "key": "8XDKpbeMzdjvuHlDaOXicWnEGxSTumw7xcWKQbYlgn8="
+                },
+                "value": {
+                  "denom": "ujuno",
+                  "amount": "90000000"
+                }
+              }
+            ],
+            "memo": "ed292d66c239f3b86f19cbb1d7c6c125464b87d0@66.42.91.67:26656",
+            "timeout_height": "0",
+            "extension_options": [],
+            "non_critical_extension_options": []
+          },
+          "auth_info": {
+            "signer_infos": [
+              {
+                "public_key": {
+                  "@type": "/cosmos.crypto.secp256k1.PubKey",
+                  "key": "Aj5A7cQK70b121WXUGuLd5Vtn8yEbvGN7YKWNGhZBBJo"
+                },
+                "mode_info": {
+                  "single": {
+                    "mode": "SIGN_MODE_DIRECT"
+                  }
+                },
+                "sequence": "0"
+              }
+            ],
+            "fee": {
+              "amount": [],
+              "gas_limit": "200000",
+              "payer": "",
+              "granter": ""
+            }
+          },
+          "signatures": [
+            "Vjo5JdEzk032H+8FGAqVyXalluOFXB1/U35VaprfxLtcSHtY2c61El4A2gZj2bX54qEq3ZBFG7uDSb/qHeKM6A=="
+          ]
+        },
+        {
+          "body": {
+            "messages": [
+              {
+                "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+                "description": {
+                  "moniker": "Army IDs",
+                  "identity": "",
+                  "website": "",
+                  "security_contact": "",
+                  "details": ""
+                },
+                "commission": {
+                  "rate": "0.100000000000000000",
+                  "max_rate": "0.200000000000000000",
+                  "max_change_rate": "0.010000000000000000"
+                },
+                "min_self_delegation": "1",
+                "delegator_address": "juno1p0nwv6qd0tl5320c44k8uag4t233gc6y9pxaua",
+                "validator_address": "junovaloper1p0nwv6qd0tl5320c44k8uag4t233gc6y6usj8y",
+                "pubkey": {
+                  "@type": "/cosmos.crypto.ed25519.PubKey",
+                  "key": "kpUHzLeUkfDDZYXOWUAcewBqibbTUwgwaG1Wkc8yzKM="
+                },
+                "value": {
+                  "denom": "ujuno",
+                  "amount": "90000000"
+                }
+              }
+            ],
+            "memo": "ff68dc9f1808d9d497a769719cecd2785e093776@207.244.245.6:26656",
+            "timeout_height": "0",
+            "extension_options": [],
+            "non_critical_extension_options": []
+          },
+          "auth_info": {
+            "signer_infos": [
+              {
+                "public_key": {
+                  "@type": "/cosmos.crypto.secp256k1.PubKey",
+                  "key": "Av6Gn6spporst5kBxTR5EoZQstBId/E3k0eqsVT1Z68w"
+                },
+                "mode_info": {
+                  "single": {
+                    "mode": "SIGN_MODE_DIRECT"
+                  }
+                },
+                "sequence": "0"
+              }
+            ],
+            "fee": {
+              "amount": [],
+              "gas_limit": "200000",
+              "payer": "",
+              "granter": ""
+            }
+          },
+          "signatures": [
+            "l9QySMVXC2TelNijZm0iYe8NMzMhoLOopWNxy1ZNOPMy7Nw4tfskalnpvVBzj5jIeNeZY2E/2jTm57/bNhvZGA=="
+          ]
+        },
+        {
+          "body": {
+            "messages": [
+              {
+                "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+                "description": {
+                  "moniker": "witval",
+                  "identity": "",
+                  "website": "",
+                  "security_contact": "",
+                  "details": ""
+                },
+                "commission": {
+                  "rate": "0.100000000000000000",
+                  "max_rate": "0.200000000000000000",
+                  "max_change_rate": "0.010000000000000000"
+                },
+                "min_self_delegation": "1",
+                "delegator_address": "juno15vcmvz78uwzr9ev9744zxcla6px3dm98htcaxd",
+                "validator_address": "junovaloper15vcmvz78uwzr9ev9744zxcla6px3dm98gkwja5",
+                "pubkey": {
+                  "@type": "/cosmos.crypto.ed25519.PubKey",
+                  "key": "To+NeXL9n3SgLTvkX/e5XzBELekOboV8wQcEXS6bTFs="
+                },
+                "value": {
+                  "denom": "ujuno",
+                  "amount": "90000000"
+                }
+              }
+            ],
+            "memo": "6ec2b1b9f0c279875de1b493278e1c54d2de98f5@104.236.76.128:26656",
+            "timeout_height": "0",
+            "extension_options": [],
+            "non_critical_extension_options": []
+          },
+          "auth_info": {
+            "signer_infos": [
+              {
+                "public_key": {
+                  "@type": "/cosmos.crypto.secp256k1.PubKey",
+                  "key": "A/pstqemZJ+ZCUPUWPiXQzIqKD1FZUs2y3NS+dYhKwzL"
+                },
+                "mode_info": {
+                  "single": {
+                    "mode": "SIGN_MODE_DIRECT"
+                  }
+                },
+                "sequence": "0"
+              }
+            ],
+            "fee": {
+              "amount": [],
+              "gas_limit": "200000",
+              "payer": "",
+              "granter": ""
+            }
+          },
+          "signatures": [
+            "oBa02SyJjtfPAVPhsmijhQsqSAE2MloBbzsIxsb6JhZRGVhSzi0tIh3U7/K+rwrnr5qwU8K9p/tQnrorUiUfNQ=="
+          ]
+        }
+      ]
     },
     "gov": {
       "starting_proposal_id": "1",
@@ -807784,7 +808712,7 @@
         "voting_period": "172800s"
       },
       "tally_params": {
-        "quorum": "0.334000000000000000",
+        "quorum": "0.250000000000000000",
         "threshold": "0.500000000000000000",
         "veto_threshold": "0.334000000000000000"
       }
