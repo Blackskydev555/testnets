@@ -1,6 +1,6 @@
 {
   "genesis_time": "2021-10-01T15:00:00.000000Z",
-  "chain_id": "juno-1",
+  "chain_id": "hera",
   "initial_height": "1",
   "consensus_params": {
     "block": {
