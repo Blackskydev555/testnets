@@ -746512,12 +746512,7 @@
           ]
         }
       ],
-      "supply": [
-        {
-          "denom": "ujuno",
-          "amount": "64903242590002"
-        }
-      ],
+      "supply": [],
       "denom_metadata": []
     },
     "capability": {
@@ -746538,12 +746533,7 @@
         "withdraw_addr_enabled": true
       },
       "fee_pool": {
-        "community_pool": [
-          {
-            "denom": "ujuno",
-            "amount": "20000000000000.000000000000000000"
-          }
-        ]
+        "community_pool": []
       },
       "delegator_withdraw_infos": null,
       "previous_proposer": "",
