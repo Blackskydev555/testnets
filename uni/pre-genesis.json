@@ -44,6 +44,13 @@
         },
         {
           "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "juno15gu3cm8dpxzf8mzl4meeu0zqa2gt23tz9u20e6",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
           "address": "juno1dszr6lrp2t7ax7l3cx432wwsy58esyvzh74jyg",
           "pub_key": null,
           "account_number": "0",
@@ -331071,6 +331078,15 @@
         "default_send_enabled": true
       },
       "balances": [
+        {
+          "address": "juno15gu3cm8dpxzf8mzl4meeu0zqa2gt23tz9u20e6",
+          "coins": [
+            {
+              "denom": "ujuno",
+              "amount": "1000000000000"
+            }
+          ]
+        },
         {
           "address": "juno1qqqyfe3l7xpxurw9e7lmplwj837uy5nu6pu5kw",
           "coins": [
