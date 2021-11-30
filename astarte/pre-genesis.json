@@ -1,6 +1,6 @@
 {
   "genesis_time": "2021-12-01T16:00:00.000000Z",
-  "chain_id": "tinia",
+  "chain_id": "astarte",
   "initial_height": "1",
   "consensus_params": {
     "block": {

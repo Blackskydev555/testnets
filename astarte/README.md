@@ -1,4 +1,4 @@
-# Junø - Tinia Testnet
+# Junø - astarte Testnet
 
 If you're interested in earning more Juno, check out [Hack Juno](https://github.com/CosmosContracts/hack-juno) or consider running a [mainnet validator](https://docs.junochain.com/validators/joining-mainnet).
 
@@ -6,10 +6,10 @@ The plan for this test will be to practice a simulated upgrade as well as test t
 
 **Genesis File**
 
-[Genesis File](/tinia/genesis.json):
+[Genesis File](/astarte/genesis.json):
 
 ```bash
-   curl -s  https://raw.githubusercontent.com/CosmosContracts/testnets/main/tinia/genesis.json >~/.juno/config/genesis.json
+   curl -s  https://raw.githubusercontent.com/CosmosContracts/testnets/main/astarte/genesis.json >~/.juno/config/genesis.json
 ```
 
 **Genesis sha256**
@@ -31,7 +31,7 @@ commit: e507450f2e20aa4017e046bd24a7d8f1d3ca437a
 
 **Seed nodes**
 
-[Full seed nodes list](/tinia/seeds.txt).
+[Full seed nodes list](/astarte/seeds.txt).
 
 ```
 TBD
@@ -93,7 +93,7 @@ Below are the instructions to generate & submit your genesis transaction
 1. Initialize the Juno directories and create the local genesis file with the correct chain-id:
 
    ```bash
-   junod init <moniker-name> --chain-id=tinia
+   junod init <moniker-name> --chain-id=astarte
    ```
 
 2. Create a local key pair:
@@ -111,7 +111,7 @@ Below are the instructions to generate & submit your genesis transaction
 4. Create the gentx, use only `9000000000ujunox`:
 
    ```bash
-   junod gentx <key-name> 9000000000ujunox --chain-id=tinia
+   junod gentx <key-name> 9000000000ujunox --chain-id=astarte
    ```
 
    If all goes well, you will see a message similar to the following:
@@ -130,11 +130,11 @@ Below are the instructions to generate & submit your genesis transaction
   git clone https://github.com/<your-github-username>/testnets
   ```
 
-- Copy the generated gentx json file to `<repo_path>/tinia/gentx/`
+- Copy the generated gentx json file to `<repo_path>/astarte/gentx/`
 
   ```sh
   > cd testnets
-  > cp ~/.juno/config/gentx/gentx*.json ./tinia/gentx/
+  > cp ~/.juno/config/gentx/gentx*.json ./astarte/gentx/
   ```
 
 - Commit and push to your repo
