@@ -8486,13 +8486,6 @@
         },
         {
           "@type": "/cosmos.auth.v1beta1.BaseAccount",
-          "address": "juno1xwazl8ftks4gn00y5x3c47auquc62ssune9ppv",
-          "pub_key": null,
-          "account_number": "0",
-          "sequence": "0"
-        },
-        {
-          "@type": "/cosmos.auth.v1beta1.BaseAccount",
           "address": "juno1dfpvvwjm08p7hlm4haxlafm2juvffggufn44s8",
           "pub_key": null,
           "account_number": "0",
@@ -414382,15 +414375,6 @@
             {
               "denom": "ujunox",
               "amount": "270155360"
-            }
-          ]
-        },
-        {
-          "address": "juno1xwazl8ftks4gn00y5x3c47auquc62ssune9ppv",
-          "coins": [
-            {
-              "denom": "ujunox",
-              "amount": "1000000085"
             }
           ]
         },
