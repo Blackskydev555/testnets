@@ -747822,7 +747822,7 @@
                 "validator_address": "junovaloper1w8cpaaljwrytquj86kvp9s72lvmddcc208ghun",
                 "pubkey": {
                   "@type": "/cosmos.crypto.ed25519.PubKey",
-                  "key": "xi03HMKSmE6buICIH04pZa000vQSBYnQHV+gBaNiTEc="
+                  "key": "WM7wspzEwfOUdS+AcbZOYDIYAz7cvYQQ148Yj+HYzgk="
                 },
                 "value": {
                   "denom": "ujunox",
@@ -747858,7 +747858,7 @@
             }
           },
           "signatures": [
-            "OwQbGEyoWUBi5dUBhrvlGJ4V5CmYjyMv9wRmDbBeGnQrbN5YhpJkjoY5p5ZdWdRJ4HGTDjBBcid9xzSHD4RiLg=="
+            "MjeSs4r26ST2qkBm2n1FIvfCAIhGyftVx9dBYF98Aq0I0FnXWoaeWRhCls2/pZuw3cwt1FDSGYi1b459qPMl1Q=="
           ]
         },
         {
