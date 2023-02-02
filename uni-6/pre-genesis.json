@@ -746510,7 +746510,16 @@
           ]
         }
       ],
-      "supply": [],
+      "supply": [
+        {
+          "denom": "ujunox",
+          "amount": "45912241589917"
+        },
+        {
+          "denom": "uusdcx",
+          "amount": "1000000000000"
+        }
+      ],
       "denom_metadata": []
     },
     "capability": {
